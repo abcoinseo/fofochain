@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: fofo-chain
+    runtime: docker
+    plan: starter
+    healthCheckPath: /health
+    envVars:
+      - key: DATA_ROOT
+        value: /var/data
+    disk:
+      name: fofo-chain-data
+      mountPath: /var/data
+      sizeGB: 5
