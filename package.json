@@ -1,0 +1,13 @@
+{
+  "name": "fofo-chain",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FOFO single-validator QBFT EVM test chain gateway for Render",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
